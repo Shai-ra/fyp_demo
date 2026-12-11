@@ -1,0 +1,41 @@
+text,label,source
+Make the checkout feel less cluttered on small phones,frontend,ai-draft
+The price looks cut off on narrow screens,frontend,ai-draft
+Customers should see a little animation when they like a product,frontend,ai-draft
+Let people switch to a darker look at night,frontend,ai-draft
+Use the brand colours and fonts everywhere,frontend,ai-draft
+Make the menu easier to reach with one thumb,frontend,ai-draft
+Highlight which step of checkout the shopper is on,frontend,ai-draft
+Show friendly pictures when the wishlist is empty,frontend,ai-draft
+Let shoppers zoom into product photos with two fingers,frontend,ai-draft
+Make the text readable for people with low vision,frontend,ai-draft
+Nobody should be able to guess another person's password reset link,backend,ai-draft
+Stop people from using the same voucher twice,backend,ai-draft
+Customers get a receipt in their inbox after paying,backend,ai-draft
+Sign out anyone who has been idle for half an hour,backend,ai-draft
+Only managers can approve refunds above 5000 rupees,backend,ai-draft
+Work out shipping cost from the weight of the parcel,backend,ai-draft
+Remind students about unpaid fees three days before the deadline,backend,ai-draft
+Make sure a seller cannot buy their own product to boost ratings,backend,ai-draft
+Clean up expired coupons every midnight,backend,ai-draft
+Keep a record of who changed each price and when,backend,ai-draft
+Let the mobile app fetch the list of courses as JSON,api,ai-draft
+Partners should be able to push new menu items to us automatically,api,ai-draft
+Tell the client app clearly when its access has expired,api,ai-draft
+Let Khalti notify us when a payment goes through,api,ai-draft
+Other shops should be able to check our stock levels from their systems,api,ai-draft
+The phone app needs a way to send a new review,api,ai-draft
+Get live currency rates from an outside service,api,ai-draft
+Respond with a clear error code when an order ID is unknown,api,ai-draft
+Let third party apps sign users in with their Google account,api,ai-draft
+Allow the React app to request the second set of results,api,ai-draft
+Each order can contain many products and each product can appear in many orders,database,ai-draft
+Keep a history of every grade a student has ever received,database,ai-draft
+Make looking up customers by phone number faster,database,ai-draft
+Phone numbers must be unique across all accounts,database,ai-draft
+Keep five years of sales records but move older ones out of the way,database,ai-draft
+We need to restore yesterday's data if something goes wrong,database,ai-draft
+Save the delivery address separately from the customer details,database,ai-draft
+Prices should never lose precision when stored,database,ai-draft
+Rename the surname field to last name everywhere it is stored,database,ai-draft
+Count how many orders came from each district last month,database,ai-draft
