@@ -1,0 +1,8 @@
+text,label
+Show a loading spinner while the product list is fetching,frontend
+Add a dark mode toggle to the settings page,frontend
+Version the API under /api/v1,api
+Document every endpoint with an OpenAPI specification,api
+Store user sessions securely with httpOnly cookies,backend
+Choose between MongoDB and PostgreSQL for storing blog posts,database
+Write a query that returns the top ten best selling products,database

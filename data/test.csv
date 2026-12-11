@@ -1,0 +1,9 @@
+text,label
+Back up the PostgreSQL database every night,database
+Implement password reset with a token that expires in one hour,backend
+Allow filtering GET /products by category and price range,api
+Show the cart item count as a badge on the cart icon,frontend
+Expose a webhook endpoint that receives payment status updates,api
+Store product prices as decimal instead of float,database
+Add role based access control so only admins can edit products,backend
+Change the homepage hero section to use the brand colours,frontend

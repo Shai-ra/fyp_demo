@@ -1,0 +1,49 @@
+text,label
+Add a login page with email and password fields,frontend
+Make the navigation bar collapse into a hamburger menu on mobile,frontend
+Show a loading spinner while the product list is fetching,frontend
+Change the homepage hero section to use the brand colours,frontend
+Display form validation errors under each input field,frontend
+Build a responsive product grid with three columns on desktop,frontend
+Add a dark mode toggle to the settings page,frontend
+Create a modal that asks the user to confirm before deleting,frontend
+Show the cart item count as a badge on the cart icon,frontend
+Make the checkout form accessible with keyboard navigation,frontend
+Add a footer with social media links and contact details,frontend
+Render user avatars in a circle next to each comment,frontend
+Hash user passwords before saving them,backend
+Send a confirmation email after a user registers,backend
+Add role based access control so only admins can edit products,backend
+Run a nightly job that removes expired sessions,backend
+Validate the uploaded file size and type on the server,backend
+Calculate the order total including tax and discounts on the server,backend
+Generate a PDF invoice when an order is completed,backend
+Implement password reset with a token that expires in one hour,backend
+Rate limit login attempts to stop brute force attacks,backend
+Log every failed payment with the error reason,backend
+Process uploaded images into thumbnails in a background worker,backend
+Store user sessions securely with httpOnly cookies,backend
+Create a REST endpoint that returns all products as JSON,api
+Add a POST /orders endpoint to create a new order,api
+Return 404 with an error message when the product id does not exist,api
+Add pagination parameters page and limit to the GET /users endpoint,api
+Document every endpoint with an OpenAPI specification,api
+Integrate the Stripe payments API for card checkout,api
+Expose a webhook endpoint that receives payment status updates,api
+Version the API under /api/v1,api
+Add JWT bearer token authentication to protected endpoints,api
+Return validation errors in a consistent JSON format,api
+Allow filtering GET /products by category and price range,api
+Call the Google Maps API to show the store location,api
+Design a users table with name email and password hash columns,database
+Add a foreign key from orders to users,database
+Create an index on the email column to speed up login lookups,database
+Write a migration that adds a phone number column to customers,database
+Model a many to many relationship between products and categories,database
+Back up the PostgreSQL database every night,database
+Seed the database with sample products for testing,database
+Normalise the address data into its own table,database
+Store product prices as decimal instead of float,database
+Choose between MongoDB and PostgreSQL for storing blog posts,database
+Add a soft delete flag to the comments table,database
+Write a query that returns the top ten best selling products,database
