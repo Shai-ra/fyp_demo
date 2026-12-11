@@ -1,34 +1,85 @@
-text,label
-Add a login page with email and password fields,frontend
-Seed the database with sample products for testing,database
-Display form validation errors under each input field,frontend
-Calculate the order total including tax and discounts on the server,backend
-Integrate the Stripe payments API for card checkout,api
-Hash user passwords before saving them,backend
-Log every failed payment with the error reason,backend
-Make the navigation bar collapse into a hamburger menu on mobile,frontend
-Add JWT bearer token authentication to protected endpoints,api
-Generate a PDF invoice when an order is completed,backend
-Validate the uploaded file size and type on the server,backend
-Model a many to many relationship between products and categories,database
-Create an index on the email column to speed up login lookups,database
-Render user avatars in a circle next to each comment,frontend
-Return validation errors in a consistent JSON format,api
-Add a footer with social media links and contact details,frontend
-Create a REST endpoint that returns all products as JSON,api
-Add a foreign key from orders to users,database
-Add a POST /orders endpoint to create a new order,api
-Rate limit login attempts to stop brute force attacks,backend
-Return 404 with an error message when the product id does not exist,api
-Send a confirmation email after a user registers,backend
-Add a soft delete flag to the comments table,database
-Call the Google Maps API to show the store location,api
-Write a migration that adds a phone number column to customers,database
-Create a modal that asks the user to confirm before deleting,frontend
-Process uploaded images into thumbnails in a background worker,backend
-Make the checkout form accessible with keyboard navigation,frontend
-Normalise the address data into its own table,database
-Run a nightly job that removes expired sessions,backend
-Build a responsive product grid with three columns on desktop,frontend
-Design a users table with name email and password hash columns,database
-Add pagination parameters page and limit to the GET /users endpoint,api
+text,label,source
+Write Swagger documentation for the order endpoints,api,ai-draft
+Let users mark restaurants as favourites with a heart icon,frontend,ai-draft
+Add a soft delete column to the products table,database,ai-draft
+Split the full name column into first name and last name,database,ai-draft
+Add a print button to the exam admit card page,frontend,ai-draft
+Send a POST request to the courier API to book a pickup,api,ai-draft
+Create a GET /products/{id} endpoint that returns one product,api,ai-draft
+Add a POST /cart/items endpoint to add a product to the cart,api,ai-draft
+List past orders on the account page with their status,frontend,ai-draft
+Create a DELETE /cart/items/{id} endpoint to remove an item,api,ai-draft
+Display a friendly message when a search returns no results,frontend,ai-draft
+Let users change the quantity in the cart with plus and minus buttons,frontend,ai-draft
+Accept a JSON body with items and address at POST /checkout,api,ai-draft
+Create a products table with name price stock and seller id,database,ai-draft
+Add a GET /health endpoint for uptime checks,api,ai-draft
+Show category icons in a scrollable row below the banner,frontend,ai-draft
+Send a reminder notification one day before the fee deadline,backend,ai-draft
+Show a small popup confirming the item was added to the cart,frontend,ai-draft
+Let customers choose standard or express delivery at checkout,frontend,ai-draft
+Write audit logs whenever an admin changes a user's role,backend,ai-draft
+Create a menu_items table linked to restaurants,database,ai-draft
+Write a query that counts orders per district,database,ai-draft
+Show product images in a swipeable gallery on the product page,frontend,ai-draft
+Verify the OTP and mark the phone number as confirmed,backend,ai-draft
+Clear the cache when a product price is updated,backend,ai-draft
+Show search suggestions in a dropdown while the user types,frontend,ai-draft
+Add created_at and updated_at timestamps to every table,database,ai-draft
+Return 401 Unauthorized when the access token is missing,api,ai-draft
+Add a PATCH /orders/{id}/status endpoint for sellers,api,ai-draft
+Generate a unique tracking number for every shipment,backend,ai-draft
+Add a price range slider to the search filter panel,frontend,ai-draft
+Add a bottom navigation bar for the mobile version,frontend,ai-draft
+Display semester results in a table with grades and credits,frontend,ai-draft
+Call the Sparrow SMS API to send order updates,api,ai-draft
+Expose GET /timetable?semester= for the mobile app,api,ai-draft
+Add a filter for vegetarian dishes on the menu page,frontend,me
+Apply the promo code and recalculate the total on the server,backend,ai-draft
+Add an auto sliding banner carousel to the homepage,frontend,ai-draft
+Use a transaction so stock and order rows update together,database,ai-draft
+Change the price column type from float to decimal,database,ai-draft
+Send an SMS to the customer when the order is shipped,backend,ai-draft
+Calculate the delivery fee based on distance from the restaurant,backend,ai-draft
+Create an index on product name to speed up search,database,ai-draft
+Add a unique constraint so one email can only register once,database,ai-draft
+Delete abandoned carts older than 30 days from the database,database,ai-draft
+Remove duplicate customer records with the same phone number,database,ai-draft
+Display the star rating and number of reviews under the product title,frontend,ai-draft
+Increase the font size of product descriptions on small screens,frontend,ai-draft
+Email a weekly sales report to every seller on Monday morning,backend,ai-draft
+Return paginated restaurant lists with total count in the response,api,ai-draft
+Archive results older than five years into a history table,database,ai-draft
+Add a check constraint so stock can never be negative,database,ai-draft
+Partition the orders table by year,database,ai-draft
+Allow users to upload and crop a profile photo,frontend,ai-draft
+Resize uploaded restaurant photos in a background job,backend,ai-draft
+Model the many to many link between students and courses,database,ai-draft
+Return 422 with field errors when the signup data is invalid,api,ai-draft
+Block a seller account after three reported frauds,backend,ai-draft
+Refund the wallet balance when an order is cancelled,backend,ai-draft
+Add a reviews table linked to products and users,database,ai-draft
+Add sort and order query parameters to GET /products,api,ai-draft
+Return search results from GET /search?q= as JSON,api,ai-draft
+Send a one time password to the phone number during sign up,backend,ai-draft
+Lock the user account for 15 minutes after five wrong passwords,backend,ai-draft
+Add a GET /students/{id}/results endpoint,api,ai-draft
+Receive Khalti payment callbacks on a webhook endpoint,api,ai-draft
+Add an API key header for partner restaurants,api,ai-draft
+Return a 429 status when a client sends too many requests,api,ai-draft
+Link riders to orders with a rider_id foreign key,database,ai-draft
+Keep the Add to Cart button visible while scrolling on mobile,frontend,ai-draft
+Only allow verified sellers to list new products,backend,ai-draft
+Restore the database from last night's backup,database,ai-draft
+Only let teachers edit marks for the courses they teach,backend,ai-draft
+Seed the database with 50 test restaurants,database,ai-draft
+Check that the requested quantity is in stock before confirming an order,backend,ai-draft
+Save the rider's last known latitude and longitude,database,ai-draft
+Expire the login session after 30 minutes of inactivity,backend,ai-draft
+Compute each student's GPA from their course grades,backend,ai-draft
+Add a refresh token endpoint at POST /auth/refresh,api,ai-draft
+Highlight the active menu item in the sidebar,frontend,ai-draft
+Grey out the buy button and show an out of stock label,frontend,ai-draft
+Add CORS headers so the React app can call the API,api,ai-draft
+Store uploaded assignments and reject files larger than 10 MB,backend,ai-draft
+Cancel unpaid orders automatically after 24 hours,backend,ai-draft

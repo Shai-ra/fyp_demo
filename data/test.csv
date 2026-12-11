@@ -1,9 +1,20 @@
-text,label
-Back up the PostgreSQL database every night,database
-Implement password reset with a token that expires in one hour,backend
-Allow filtering GET /products by category and price range,api
-Show the cart item count as a badge on the cart icon,frontend
-Expose a webhook endpoint that receives payment status updates,api
-Store product prices as decimal instead of float,database
-Add role based access control so only admins can edit products,backend
-Change the homepage hero section to use the brand colours,frontend
+text,label,source
+Store marks in a results table keyed by student and course,database,ai-draft
+Store delivery addresses in a separate addresses table,database,ai-draft
+Generate a PDF admit card for each eligible student,backend,ai-draft
+Show the weekly class timetable as a colour coded grid,frontend,ai-draft
+Hide a product automatically when its stock reaches zero,backend,ai-draft
+Write a query that lists the top five sellers by revenue this month,database,ai-draft
+Show the seller name and rating near the product price,frontend,ai-draft
+Let shoppers pick a size and colour before adding a product to the cart,frontend,ai-draft
+Rename the userName field to username in all API responses,api,ai-draft
+Return image URLs instead of raw files from GET /products,api,ai-draft
+Connect to the Khalti API to verify a payment,api,ai-draft
+Recalculate the seller rating every time a review is posted,backend,ai-draft
+Store each order item in its own row with quantity and price,database,ai-draft
+Show a skeleton loader while the restaurant list loads,frontend,ai-draft
+Filter offensive words out of product reviews before saving them,backend,ai-draft
+Add a status column to orders with a default of pending,database,ai-draft
+Show the live delivery rider position on a map screen,frontend,ai-draft
+Fetch exchange rates from an external currency API,api,ai-draft
+Check that the coupon has not expired before applying it,backend,ai-draft

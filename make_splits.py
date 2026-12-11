@@ -1,12 +1,13 @@
-"""Step 1: split your labelled CSV into train / validation / test files.
-Usage:  python make_splits.py data/dataset.csv
-"""
 import sys
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
 src = sys.argv[1] if len(sys.argv) > 1 else "data/dataset.csv"
-df = pd.read_csv(src).dropna(subset=["text", "label"])
+df = pd.read_csv(src, encoding="utf-8-sig", skip_blank_lines=True)
+df.columns = [str(c).strip().lower() for c in df.columns]
+if "text" not in df.columns or "label" not in df.columns:
+    sys.exit(f"Line 1 of {src} must be the header 'text,label,source' but it is: {list(df.columns)}")
+df = df.dropna(subset=["text", "label"])
 df["text"] = df["text"].astype(str).str.strip()
 df["label"] = df["label"].astype(str).str.strip().str.lower()
 before = len(df)

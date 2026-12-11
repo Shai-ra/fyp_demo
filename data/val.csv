@@ -1,8 +1,19 @@
-text,label
-Show a loading spinner while the product list is fetching,frontend
-Add a dark mode toggle to the settings page,frontend
-Version the API under /api/v1,api
-Document every endpoint with an OpenAPI specification,api
-Store user sessions securely with httpOnly cookies,backend
-Choose between MongoDB and PostgreSQL for storing blog posts,database
-Write a query that returns the top ten best selling products,database
+text,label,source
+Build a delivery address form with dropdowns for province and district,frontend,ai-draft
+Create a students table with roll number name and programme,database,ai-draft
+Prevent students from registering for two classes at the same time,backend,ai-draft
+Assign each new order to the nearest available rider,backend,ai-draft
+Display a countdown timer above the flash sale products,frontend,ai-draft
+Use the Google Maps Distance Matrix API to estimate delivery time,api,ai-draft
+Add an index on roll number for faster result lookups,database,ai-draft
+Log in with Google using the OAuth API,api,ai-draft
+Show an order summary box on the right side of the checkout page,frontend,ai-draft
+Translate the interface labels into Nepali when the language toggle is switched,frontend,ai-draft
+Write a migration that renames the phone column to mobile_number,database,ai-draft
+Create a POST /assignments endpoint that accepts file uploads,api,ai-draft
+Integrate the eSewa payment API at checkout,api,ai-draft
+Retry failed notification emails up to three times,backend,ai-draft
+Version the endpoints under /api/v2 without breaking v1,api,ai-draft
+Encrypt saved card details before they are stored,backend,ai-draft
+Back up the MySQL database to cloud storage every night,database,ai-draft
+Put the logout button inside the account dropdown menu,frontend,ai-draft
