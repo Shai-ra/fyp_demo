@@ -1,129 +1,185 @@
 text,label,source
-Expire the login session after 30 minutes of inactivity,backend,ai-draft
-Add a PATCH /orders/{id}/status endpoint for sellers,api,ai-draft
-Add a Getting Help page with a link to report problems,frontend,https://github.com/chrishavlin/spectra_inspector/issues/245
-Return structured error responses that say where each error came from,api,https://github.com/kiskaadee/type-hints/issues/2
-Create REST API handlers and connect them to the server router,api,https://github.com/Sura3607/LexiSprint/issues/6
-Show the live delivery rider position on a map screen,frontend,ai-draft
-Translate the interface labels into Nepali when the language toggle is switched,frontend,ai-draft
-Compare invite emails without case sensitivity during sign up,backend,https://github.com/iuliandita/ditero/issues/1293
-Allow users to upload and crop a profile photo,frontend,ai-draft
-Recalculate the seller rating every time a review is posted,backend,ai-draft
-Check that the requested quantity is in stock before confirming an order,backend,ai-draft
-Require the asset owner to approve before an asset is added to a data product,backend,https://github.com/open-metadata/OpenMetadata/issues/39712
-Return paginated restaurant lists with total count in the response,api,ai-draft
-List past orders on the account page with their status,frontend,ai-draft
-Filter offensive words out of product reviews before saving them,backend,ai-draft
-Add CORS headers so the React app can call the API,api,ai-draft
-Add missing database indexes to speed up the recipe list,database,https://github.com/dominikdorawaa/Mealories/issues/241
-Add an index on roll number for faster result lookups,database,ai-draft
-Add a POST /cart/items endpoint to add a product to the cart,api,ai-draft
-Add liveness and readiness endpoints for monitoring,api,https://github.com/lucasmazevedo/signport/issues/20
-Build an HTTP endpoint that receives prediction logs and checks project tokens,api,https://github.com/aither-computer/aither/issues/30
-Return search results from GET /search?q= as JSON,api,ai-draft
-Add a reviews table linked to products and users,database,ai-draft
-Split the full name column into first name and last name,database,ai-draft
-Write audit logs whenever an admin changes a user's role,backend,ai-draft
-Only let teachers edit marks for the courses they teach,backend,ai-draft
-Create a categories table with id name description and a link to the user,database,https://github.com/artur-calderon/studyhub/issues/17
-Sync data from a Google Sheets CSV file on a schedule,backend,https://github.com/Sura3607/LexiSprint/issues/3
-Accept a JSON body with items and address at POST /checkout,api,ai-draft
-Model the many to many link between students and courses,database,ai-draft
-Create a menu_items table linked to restaurants,database,ai-draft
-Use a transaction so stock and order rows update together,database,ai-draft
-Record every stock change as a stock movement entry instead of editing the quantity,backend,https://github.com/ediiin/rsl-market/issues/15
-Change the price column type from float to decimal,database,ai-draft
-Add an optional Until field to the add entry form,frontend,https://github.com/isaac-world/yala/issues/141
-Archive results older than five years into a history table,database,ai-draft
-Add an auto sliding banner carousel to the homepage,frontend,ai-draft
-Add endpoints to search laptops by device ID and list linked tickets,api,https://github.com/TonyThesslund/company-brain/issues/26
-Add a login route that redirects to the Keycloak sign in page,frontend,https://github.com/denisoncorbal/bisproject/issues/3
-Show the weekly class timetable as a colour coded grid,frontend,ai-draft
-Create a users table with a unique email and a hashed password,database,https://github.com/artur-calderon/studyhub/issues/9
-Return 422 with field errors when the signup data is invalid,api,ai-draft
-Save the rider's last known latitude and longitude,database,ai-draft
-Add a finance dashboard showing revenue costs and profit,frontend,https://github.com/malikdamian/zapisani/issues/15
-Email a weekly sales report to every seller on Monday morning,backend,ai-draft
-Send a reminder notification one day before the fee deadline,backend,ai-draft
-Add a POST /api/contact endpoint that returns 400 for invalid data,api,https://github.com/Jostrod/RatNeck-Bandpage/issues/117
-Block a seller account after three reported frauds,backend,ai-draft
-Create a GET /products/{id} endpoint that returns one product,api,ai-draft
-Check the server connection and validate the user's permissions,backend,https://github.com/dr3as/immich-memories/issues/5
-Add a POST /api/v1/auth/register endpoint that returns 409 when the email is taken,api,https://github.com/StrugariuFilip/Cashflow/issues/8
-Add endpoints to search published guides and return guide details,api,https://github.com/TonyThesslund/company-brain/issues/28
-Fix orders not being saved after moving to the new Postgres database,database,https://github.com/mygogocash/gogocash-monorepo/issues/8973
-Let customers choose standard or express delivery at checkout,frontend,ai-draft
-Let users mark restaurants as favourites with a heart icon,frontend,ai-draft
-Expose GET /timetable?semester= for the mobile app,api,ai-draft
-Add a totals page and an adjustment form for staff,frontend,https://github.com/StokicMarko/seaweed-platform-clearshore/issues/246
-Generate a four round study session from the pool of saved words,backend,https://github.com/Sura3607/LexiSprint/issues/4
-Clear the cache when a product price is updated,backend,ai-draft
-Send an optional notification email when a contact message is received,backend,https://github.com/hamdaaden/hamda-aden-portfolio/issues/22
-Add a bottom navigation bar for the mobile version,frontend,ai-draft
-Return 401 Unauthorized when the access token is missing,api,ai-draft
-Add a table that stores the last seen state of each workflow trigger,database,https://github.com/b45ti3n/Area/issues/69
-Seed the database with 50 test restaurants,database,ai-draft
-Set up migration tooling and run migrations when the server starts,database,https://github.com/TheGoldFlash/Area/issues/7
-Use database transactions so conversion records are not lost when saving,database,https://github.com/mygogocash/gogocash-monorepo/issues/8978
-Only let authorized users manage academic years and semesters,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/116
-Display a friendly message when a search returns no results,frontend,ai-draft
-Add a refresh token endpoint at POST /auth/refresh,api,ai-draft
-Redesign the storefront and admin pages with a modern user interface,frontend,https://github.com/piyushmakhija28/mvp-amazon/issues/9
-Write a seed script that fills the development database with sample users and posts,database,https://github.com/hack4impact-calpoly/slo-village/issues/22
-Show category icons in a scrollable row below the banner,frontend,ai-draft
-Write a query that counts orders per district,database,ai-draft
-Add a GET /students/{id}/results endpoint,api,ai-draft
-Integrate the eSewa payment API at checkout,api,ai-draft
-Store one record per workflow run with its duration and outcome,database,https://github.com/b45ti3n/Area/issues/68
-Create a reports schema that stores who reported which post,database,https://github.com/hack4impact-calpoly/slo-village/issues/21
-Show search suggestions in a dropdown while the user types,frontend,ai-draft
-Generate a PDF admit card for each eligible student,backend,ai-draft
-Add admin endpoints to list create and update products,api,https://github.com/sidnei-junior/keep-card/issues/79
-Design the candidate application form with name photo and reasoning fields,frontend,https://github.com/codersforcauses/aeva-voting-system/issues/5
-Back up the MySQL database to cloud storage every night,database,ai-draft
-Encrypt saved card details before they are stored,backend,ai-draft
-Restore the database from last night's backup,database,ai-draft
-Create a notes table linked to users with title content category and timestamps,database,https://github.com/artur-calderon/studyhub/issues/14
-Add a remove photo button to the craft form,frontend,https://github.com/cnblkGH/SWE573Repository/issues/39
-Let users change the quantity in the cart with plus and minus buttons,frontend,ai-draft
-Show product images in a swipeable gallery on the product page,frontend,ai-draft
-Only let authorized users create update and delete course units,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/97
-Add a price range slider to the search filter panel,frontend,ai-draft
-Call the Sparrow SMS API to send order updates,api,ai-draft
-Add an endpoint that receives OpenTelemetry traces,api,https://github.com/aither-computer/aither/issues/14
-Add created_at and updated_at timestamps to every table,database,ai-draft
-Hide a product automatically when its stock reaches zero,backend,ai-draft
-Store each order item in its own row with quantity and price,database,ai-draft
-Show a retry button on the row when reading a form fails,frontend,https://github.com/edaubert42/applai/issues/523
-Increase the font size of product descriptions on small screens,frontend,ai-draft
-Put the logout button inside the account dropdown menu,frontend,ai-draft
-Write a query that lists the top five sellers by revenue this month,database,ai-draft
-Store uploaded assignments and reject files larger than 10 MB,backend,ai-draft
-Display semester results in a table with grades and credits,frontend,ai-draft
-Highlight the active menu item in the sidebar,frontend,ai-draft
-Return a 429 status when a client sends too many requests,api,ai-draft
-Cancel unpaid orders automatically after 24 hours,backend,ai-draft
-Log in with Google using the OAuth API,api,ai-draft
-Build a delivery address form with dropdowns for province and district,frontend,ai-draft
-Validate that only authorized users can link course units to degree programmes,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/105
-Build reusable form components for buttons inputs chips and checkboxes,frontend,https://github.com/satrialeka-sate/pelita-care/issues/3
-Add authentication middleware that checks every request on the server,backend,https://github.com/Sura3607/LexiSprint/issues/6
-Create a contact page with an email and message form,frontend,https://github.com/Jostrod/RatNeck-Bandpage/issues/118
-Create an index on product name to speed up search,database,ai-draft
-Add a button on the admin page that deactivates all visible groups,frontend,https://github.com/Oslo-kommune-Utdanningsetaten/mestring/issues/277
+Send a one time password to the phone number during sign up,backend,ai-draft
+"Large readable text, high contrast, and clearly marked seat choices would help passengers with poor eyesight.",frontend,me
+Only authorised medical staff should be able to view or update a patient's clinical notes.,backend,me
+Add a soft delete column to the products table,database,ai-draft
 Apply the promo code and recalculate the total on the server,backend,ai-draft
-Update the user's learning streak when a study session ends,backend,https://github.com/Sura3607/LexiSprint/issues/5
-Create an agents table and fill it with sample data,database,https://github.com/Abderrahim-stifa/AICompanyOS/issues/8
-Add an API key header for partner restaurants,api,ai-draft
-Generate a unique tracking number for every shipment,backend,ai-draft
-Show an order summary box on the right side of the checkout page,frontend,ai-draft
-Assign each new order to the nearest available rider,backend,ai-draft
-Make the Add Item button open a dialog on the dashboard like the other buttons,frontend,https://github.com/Paul-Austin-Oswego-CSC480-HCI521/gift-app/issues/306
-Calculate the delivery fee based on distance from the restaurant,backend,ai-draft
-Add a status column to orders with a default of pending,database,ai-draft
-Receive Khalti payment callbacks on a webhook endpoint,api,ai-draft
-Add sort and order query parameters to GET /products,api,ai-draft
+Return structured error responses that say where each error came from,api,https://github.com/kiskaadee/type-hints/issues/2
+A college student portal should be able to check a student's borrowing status after receiving permission.,api,me
+The system must never assign the same doctor to two patients at the same time.,backend,me
+Clean up the code of the grading page form,frontend,https://github.com/fdnd-agency/footguard/issues/500
+Show category icons in a scrollable row below the banner,frontend,ai-draft
+Add authentication middleware that checks every request on the server,backend,https://github.com/Sura3607/LexiSprint/issues/6
+The system has to calculate overdue fines based on the number of late days and the library's rules.,backend,me
+The appointment options and form fields are difficult to read and use on a small phone screen.,frontend,me
+Display a countdown timer above the flash sale products,frontend,ai-draft
+The system needs to use a payment provider for fees and a text messaging service for appointment reminders.,api,me
+Move ideas out of the posts table into their own table,database,https://github.com/vcuturic/Idejas/issues/3
+Highlight the active menu item in the sidebar,frontend,ai-draft
+Archive results older than five years into a history table,database,ai-draft
+The system should automatically update trip availability and mark past journeys as completed each night.,backend,me
+Add a finance dashboard showing revenue costs and profit,frontend,https://github.com/malikdamian/zapisani/issues/15
+A partner fitness platform should be able to check class availability and confirm eligible member bookings with permission.,api,me
+The seat layout and passenger details are cramped and difficult to use on a small phone.,frontend,me
+Check that the coupon has not expired before applying it,backend,ai-draft
+The patient should receive a confirmation after booking and a reminder before the appointment.,backend,me
+"The mobile app needs to retrieve membership details and class schedules and send sign-up, booking, and cancellation requests.",api,me
+"Old journey records should be archived but remain recoverable for refunds, complaints, and reporting.",database,me
+Generate a PDF admit card for each eligible student,backend,ai-draft
+Create a GET /products/{id} endpoint that returns one product,api,ai-draft
+Lock the user account for 15 minutes after five wrong passwords,backend,ai-draft
 Partition the orders table by year,database,ai-draft
+Store uploaded assignments and reject files larger than 10 MB,backend,ai-draft
+Write audit logs whenever an admin changes a user's role,backend,ai-draft
+"The system should return a clear response when a book is unavailable, a renewal is not allowed, or a request is incomplete.",api,me
+"Passengers and staff often search by ticket reference, passenger name, route, or travel date.",database,me
+Return 422 with field errors when the signup data is invalid,api,ai-draft
+Block a seller account after three reported frauds,backend,ai-draft
+Deliver emails with permission checks and automatic retries,backend,https://github.com/theharithsa/SalesDrone/issues/256
+"Passenger details, ticket records, payment history, and completed journey information need to be retained for the required period.",database,me
+Add a check constraint so stock can never be negative,database,ai-draft
+Delete abandoned carts older than 30 days from the database,database,ai-draft
+Verify the OTP and mark the phone number as confirmed,backend,ai-draft
+Add a remove photo button to the craft form,frontend,https://github.com/cnblkGH/SWE573Repository/issues/39
+Add a Getting Help page with a link to report problems,frontend,https://github.com/chrishavlin/spectra_inspector/issues/245
+Make the Add Item button open a dialog on the dashboard like the other buttons,frontend,https://github.com/Paul-Austin-Oswego-CSC480-HCI521/gift-app/issues/306
+Check the server connection and validate the user's permissions,backend,https://github.com/dr3as/immich-memories/issues/5
+Send a reminder notification one day before the fee deadline,backend,ai-draft
+Resize uploaded restaurant photos in a background job,backend,ai-draft
+Log in with Google using the OAuth API,api,ai-draft
+Add a status column to orders with a default of pending,database,ai-draft
+Add endpoints to search laptops by device ID and list linked tickets,api,https://github.com/TonyThesslund/company-brain/issues/26
+The system must never sell the same seat to two passengers for the same trip.,backend,me
+Add subcategories to product categories using a parent category column,database,https://github.com/ediiin/rsl-market/issues/17
+Call the Sparrow SMS API to send order updates,api,ai-draft
+Add a GET /students/{id}/results endpoint,api,ai-draft
+"The system needs to connect with a payment provider, a map service, and a text messaging service.",api,me
+Remove duplicate customer records with the same phone number,database,ai-draft
+"Staff often search for patients by patient number, name, phone number, or appointment date.",database,me
+"The system should explain when a membership is inactive, a class is full, or submitted details are invalid.",api,me
+Receive Khalti payment callbacks on a webhook endpoint,api,ai-draft
+The system must never allow a book to be borrowed by two students at the same time.,backend,me
+Return a 429 status when a client sends too many requests,api,ai-draft
+"The system has to calculate membership costs, discounts, late fees, and refunds.",backend,me
+Add a refresh token endpoint at POST /auth/refresh,api,ai-draft
+Write a query that counts orders per district,database,ai-draft
+Add an index on roll number for faster result lookups,database,ai-draft
+Add admin endpoints to list create and update products,api,https://github.com/sidnei-junior/keep-card/issues/79
+List past orders on the account page with their status,frontend,ai-draft
+"Only gym administrators should be able to change membership prices, approve refunds, or manage staff access.",backend,me
+The system should check due dates each night and identify books that have become overdue.,backend,me
+"The mobile app needs to retrieve book details and availability and send requests to borrow, renew, or reserve books.",api,me
+Add an endpoint that receives OpenTelemetry traces,api,https://github.com/aither-computer/aither/issues/14
+Add endpoints to search published guides and return guide details,api,https://github.com/TonyThesslund/company-brain/issues/28
+Build a delivery address form with dropdowns for province and district,frontend,ai-draft
+Add an API key header for partner restaurants,api,ai-draft
+Keep the Add to Cart button visible while scrolling on mobile,frontend,ai-draft
+Add a switch between Estonian and English for the interface,frontend,https://github.com/rakenduste-programmeerimine-2026/Excel-for-Dummies/issues/111
+Add created_at and updated_at timestamps to every table,database,ai-draft
+Allow users to upload and crop a profile photo,frontend,ai-draft
+Use a transaction so stock and order rows update together,database,ai-draft
+Calculate the delivery fee based on distance from the restaurant,backend,ai-draft
+Return 401 Unauthorized when the access token is missing,api,ai-draft
+Prevent students from registering for two classes at the same time,backend,ai-draft
+Old appointment and treatment records should be archived securely while remaining available to authorised staff when needed.,database,me
+"Available books, borrowed books, and overdue books should have distinct labels and easy-to-recognise colours.",frontend,me
+Create a reports schema that stores who reported which post,database,https://github.com/hack4impact-calpoly/slo-village/issues/21
+Set up migration tooling and run migrations when the server starts,database,https://github.com/TheGoldFlash/Area/issues/7
+Cancel unpaid orders automatically after 24 hours,backend,ai-draft
+Show an order summary box on the right side of the checkout page,frontend,ai-draft
+Add CORS headers so the React app can call the API,api,ai-draft
+Return paginated restaurant lists with total count in the response,api,ai-draft
+"The system has to calculate ticket prices, discounts, and any cancellation or refund amount.",backend,me
+"Available appointment times should be grouped clearly, with unavailable times shown in a muted colour.",frontend,me
+Recalculate the seller rating every time a review is posted,backend,ai-draft
+The system needs to connect with a payment provider and a messaging service for receipts and reminders.,api,me
+Fix inventory permissions so users can view each other's inventories for exchanges,backend,https://github.com/csmith1188/Formbar.js/issues/1186
+"The student should receive a message when a book is borrowed, due soon, overdue, or ready for collection.",backend,me
+"One member can make many class bookings, and one membership plan can be used by many members.",database,me
+Redesign the storefront and admin pages with a modern user interface,frontend,https://github.com/piyushmakhija28/mvp-amazon/issues/9
+Create a notes table linked to users with title content category and timestamps,database,https://github.com/artur-calderon/studyhub/issues/14
+Model the many to many link between students and courses,database,ai-draft
+The member should receive a confirmation after payment and a reminder before a membership or class booking expires.,backend,me
+Create a students table with roll number name and programme,database,ai-draft
+Design the candidate application form with name photo and reasoning fields,frontend,https://github.com/codersforcauses/aeva-voting-system/issues/5
+The system should return a clear error message when a requested appointment time is unavailable or the details are incomplete.,api,me
+Let users change the quantity in the cart with plus and minus buttons,frontend,ai-draft
+Store marks in a results table keyed by student and course,database,ai-draft
+"Large text, high contrast, and simple navigation with descriptive labels would help members with poor eyesight.",frontend,me
+Build an HTTP endpoint that receives prediction logs and checks project tokens,api,https://github.com/aither-computer/aither/issues/30
+Only let authorized users create update and delete course units,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/97
+Put the logout button inside the account dropdown menu,frontend,ai-draft
+Create an order form and status button with input validation and screen reader announcements,frontend,https://github.com/BiscuitPapi/production-order-dashboard/issues/6
+Each patient should have one unique patient number that is not assigned to anyone else.,database,me
+"The payment provider should automatically notify the system when a payment succeeds, fails, or is refunded.",api,me
+Add a PATCH /orders/{id}/status endpoint for sellers,api,ai-draft
+Only let authorized users manage academic years and semesters,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/116
+Seed the database with 50 test restaurants,database,ai-draft
+Accept a JSON body with items and address at POST /checkout,api,ai-draft
+The mobile app needs to retrieve available doctors and appointment times and send booking or cancellation details.,api,me
+"The mobile app needs to retrieve routes, departure times, seat availability, and ticket details and send booking information.",api,me
+Increase the font size of product descriptions on small screens,frontend,ai-draft
+Record every stock change as a stock movement entry instead of editing the quantity,backend,https://github.com/ediiin/rsl-market/issues/15
+Generate a unique tracking number for every shipment,backend,ai-draft
+Expired membership and old attendance records should be archived but remain available for renewals and reports.,database,me
+The system should check membership expiry dates each night and flag plans that need renewal.,backend,me
 Add a unique constraint so one email can only register once,database,ai-draft
-Remove the refresh button from the feed page,frontend,https://github.com/Forge-NU/software-team-1/issues/122
+The system needs to use an email or text messaging service to send due-date reminders and reservation alerts.,api,me
+Write a seed script that fills the development database with sample users and posts,database,https://github.com/hack4impact-calpoly/slo-village/issues/22
+Create REST API handlers and connect them to the server router,api,https://github.com/Sura3607/LexiSprint/issues/6
+Add an optional Until field to the add entry form,frontend,https://github.com/isaac-world/yala/issues/141
+Show a small popup confirming the item was added to the cart,frontend,ai-draft
+Add a POST /api/v1/auth/register endpoint that returns 409 when the email is taken,api,https://github.com/StrugariuFilip/Cashflow/issues/8
+Return search results from GET /search?q= as JSON,api,ai-draft
+"Only authorised staff should be able to add routes, change schedules, or cancel a trip.",backend,me
+"Book details, borrowing history, member records, and fine payments need to be kept for future reference.",database,me
+Add sort and order query parameters to GET /products,api,ai-draft
+Add an endpoint that returns agreement details and downloads the agreement as a PDF,api,https://github.com/TonyThesslund/company-brain/issues/27
+Write a migration that renames the phone column to mobile_number,database,ai-draft
+Add a reviews table linked to products and users,database,ai-draft
+A short message and moving progress indicator should appear while appointment details are loading.,frontend,me
+Let shoppers pick a size and colour before adding a product to the cart,frontend,ai-draft
+Link riders to orders with a rider_id foreign key,database,ai-draft
+Translate the interface labels into Nepali when the language toggle is switched,frontend,ai-draft
+Build reusable form components for buttons inputs chips and checkboxes,frontend,https://github.com/satrialeka-sate/pelita-care/issues/3
+A clear progress indicator should appear while membership details or class availability are loading.,frontend,me
+Integrate the eSewa payment API at checkout,api,ai-draft
+Grey out the buy button and show an out of stock label,frontend,ai-draft
+Expose GET /timetable?semester= for the mobile app,api,ai-draft
+Assign each new order to the nearest available rider,backend,ai-draft
+Add a button on the admin page that deactivates all visible groups,frontend,https://github.com/Oslo-kommune-Utdanningsetaten/mestring/issues/277
+Filter offensive words out of product reviews before saving them,backend,ai-draft
+Write a query that lists the top five sellers by revenue this month,database,ai-draft
+"One patient can have many appointments, and one doctor can see many patients at different times.",database,me
+Display semester results in a table with grades and credits,frontend,ai-draft
+Store delivery addresses in a separate addresses table,database,ai-draft
+Add an auto sliding banner carousel to the homepage,frontend,ai-draft
+Display a friendly message when a search returns no results,frontend,ai-draft
+"After joining or paying, the member should see their plan, start date, expiry date, and confirmation.",frontend,me
+Expire the login session after 30 minutes of inactivity,backend,ai-draft
+Add missing database indexes to speed up the recipe list,database,https://github.com/dominikdorawaa/Mealories/issues/241
+Add a filter for vegetarian dishes on the menu page,frontend,me
+Email a weekly sales report to every seller on Monday morning,backend,ai-draft
+Old borrowing records should be archived and recoverable when needed for disputes or academic records.,database,me
+Add a bottom navigation bar for the mobile version,frontend,ai-draft
+Add a totals page and an adjustment form for staff,frontend,https://github.com/StokicMarko/seaweed-platform-clearshore/issues/246
+Fix table migrations that use MySQL syntax on SQLite and PostgreSQL,database,https://github.com/quantum-php/framework/issues/754
+Clear the cache when a product price is updated,backend,ai-draft
+Show a skeleton loader while the restaurant list loads,frontend,ai-draft
+Create a contact page with an email and message form,frontend,https://github.com/Jostrod/RatNeck-Bandpage/issues/118
+Write a migration that creates workflow run and node result tables,database,https://github.com/TheGoldFlash/Area/issues/8
+Add a print button to the exam admit card page,frontend,ai-draft
+Show the seller name and rating near the product price,frontend,ai-draft
+"One passenger can have many bookings, and one trip can have many passenger tickets.",database,me
 Add a GET /health endpoint for uptime checks,api,ai-draft
+Show the live delivery rider position on a map screen,frontend,ai-draft
+A health insurer should be able to verify a patient's appointment and submit an eligible claim with permission.,api,me
+The book search and borrowing options may be too crowded to use comfortably on a small phone.,frontend,me
+Update the user's learning streak when a study session ends,backend,https://github.com/Sura3607/LexiSprint/issues/5
+Fix orders not being saved after moving to the new Postgres database,database,https://github.com/mygogocash/gogocash-monorepo/issues/8973
+The messaging service should automatically tell the system whether a reminder was delivered or failed.,api,me
+Use database transactions so conversion records are not lost when saving,database,https://github.com/mygogocash/gogocash-monorepo/issues/8978
+Generate a four round study session from the pool of saved words,backend,https://github.com/Sura3607/LexiSprint/issues/4
+Save the rider's last known latitude and longitude,database,ai-draft
+Create a menu_items table linked to restaurants,database,ai-draft
+Show search suggestions in a dropdown while the user types,frontend,ai-draft

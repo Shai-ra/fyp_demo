@@ -1,29 +1,41 @@
 text,label,source
-Connect to the Khalti API to verify a payment,api,ai-draft
-Add an endpoint that returns agreement details and downloads the agreement as a PDF,api,https://github.com/TonyThesslund/company-brain/issues/27
-Use the Google Maps Distance Matrix API to estimate delivery time,api,ai-draft
-Link riders to orders with a rider_id foreign key,database,ai-draft
-Keep the Add to Cart button visible while scrolling on mobile,frontend,ai-draft
-Add a soft delete column to the products table,database,ai-draft
-Clean up the code of the grading page form,frontend,https://github.com/fdnd-agency/footguard/issues/500
-Write Swagger documentation for the order endpoints,api,ai-draft
-Fix inventory permissions so users can view each other's inventories for exchanges,backend,https://github.com/csmith1188/Formbar.js/issues/1186
-Create a POST /assignments endpoint that accepts file uploads,api,ai-draft
-Create a products table with name price stock and seller id,database,ai-draft
-Compute each student's GPA from their course grades,backend,ai-draft
-Retry failed notification emails up to three times,backend,ai-draft
-Resize uploaded restaurant photos in a background job,backend,ai-draft
-Create an order form and status button with input validation and screen reader announcements,frontend,https://github.com/BiscuitPapi/production-order-dashboard/issues/6
+Remove the refresh button from the feed page,frontend,https://github.com/Forge-NU/software-team-1/issues/122
+The passenger should receive a ticket confirmation after successful payment and an alert if the trip changes.,backend,me
+A travel agency should be able to check available trips and book tickets for its customers with permission.,api,me
 Send a POST request to the courier API to book a pickup,api,ai-draft
-Show the seller name and rating near the product price,frontend,ai-draft
-Store marks in a results table keyed by student and course,database,ai-draft
-Prevent students from registering for two classes at the same time,backend,ai-draft
-Show the side menu items dynamically based on which application the user can access,frontend,https://github.com/SPOCP/spocp-port-call-api/issues/696
-Create a students table with roll number name and programme,database,ai-draft
-Grey out the buy button and show an out of stock label,frontend,ai-draft
-Show a skeleton loader while the restaurant list loads,frontend,ai-draft
-Check that the coupon has not expired before applying it,backend,ai-draft
-Add subcategories to product categories using a parent category column,database,https://github.com/ediiin/rsl-market/issues/17
-Store delivery addresses in a separate addresses table,database,ai-draft
-Lock the user account for 15 minutes after five wrong passwords,backend,ai-draft
-Add a /health endpoint that reports the status of the server and database,api,https://github.com/Yoyott29/Area/issues/18
+Create a DELETE /cart/items/{id} endpoint to remove an item,api,ai-draft
+Compare invite emails without case sensitivity during sign up,backend,https://github.com/iuliandita/ditero/issues/1293
+"Students and librarians often search by book title, author, subject, barcode, or student number.",database,me
+Check that the requested quantity is in stock before confirming an order,backend,ai-draft
+Encrypt saved card details before they are stored,backend,ai-draft
+Only allow verified sellers to list new products,backend,ai-draft
+Display the star rating and number of reviews under the product title,frontend,ai-draft
+Only let teachers edit marks for the courses they teach,backend,ai-draft
+Create a users table with a unique email and a hashed password,database,https://github.com/artur-calderon/studyhub/issues/9
+Require the asset owner to approve before an asset is added to a data product,backend,https://github.com/open-metadata/OpenMetadata/issues/39712
+"After borrowing a book, the student should see its title, due date, and borrowing confirmation.",frontend,me
+Add a POST /cart/items endpoint to add a product to the cart,api,ai-draft
+Create a products table with name price stock and seller id,database,ai-draft
+"Departure times, prices, and available seats should be separated into clear sections with consistent colours.",frontend,me
+"After paying, the passenger should see the trip details, seat number, ticket reference, and payment confirmation.",frontend,me
+The system has to calculate consultation charges and any applicable cancellation fees.,backend,me
+Hide a product automatically when its stock reaches zero,backend,ai-draft
+"Membership options, class times, and payment information should be separated and labelled with consistent colours.",frontend,me
+"One student can borrow many books over time, and one book title can have many physical copies.",database,me
+Add liveness and readiness endpoints for monitoring,api,https://github.com/lucasmazevedo/signport/issues/20
+Split the full name column into first name and last name,database,ai-draft
+Each ticket should have a unique reference number so it cannot be confused with another ticket.,database,me
+A loading indicator with a short message should appear while routes and available seats are being checked.,frontend,me
+"Adjustable text size, strong contrast, and simple icons with text labels would help users with poor eyesight.",frontend,me
+Add endpoints to search customers by organisation name or customer ID,api,https://github.com/TonyThesslund/company-brain/issues/25
+Connect to the Khalti API to verify a payment,api,ai-draft
+Each member should have a unique membership number that is not shared with another person.,database,me
+"Staff often search for members by membership number, name, phone number, or membership status.",database,me
+"Member details, membership history, payment records, and attendance history need to be retained securely.",database,me
+A progress message should appear while the system searches the catalogue or checks a book's availability.,frontend,me
+Add an address search box that shows evidence for the surrounding area,frontend,https://github.com/AlexFar10/LandCheck/issues/70
+Send an SMS to the customer when the order is shipped,backend,ai-draft
+Version the endpoints under /api/v2 without breaking v1,api,ai-draft
+Rename the userName field to username in all API responses,api,ai-draft
+Write Swagger documentation for the order endpoints,api,ai-draft
+Back up the MySQL database to cloud storage every night,database,ai-draft

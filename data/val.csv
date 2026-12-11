@@ -1,29 +1,41 @@
 text,label,source
+Send an optional notification email when a contact message is received,backend,https://github.com/hamdaaden/hamda-aden-portfolio/issues/22
+Use the Google Maps Distance Matrix API to estimate delivery time,api,ai-draft
 Return image URLs instead of raw files from GET /products,api,ai-draft
-Let shoppers pick a size and colour before adding a product to the cart,frontend,ai-draft
-Write a migration that renames the phone column to mobile_number,database,ai-draft
-Deliver emails with permission checks and automatic retries,backend,https://github.com/theharithsa/SalesDrone/issues/256
-Send a one time password to the phone number during sign up,backend,ai-draft
-Display a countdown timer above the flash sale products,frontend,ai-draft
-Add a switch between Estonian and English for the interface,frontend,https://github.com/rakenduste-programmeerimine-2026/Excel-for-Dummies/issues/111
-Version the endpoints under /api/v2 without breaking v1,api,ai-draft
-Show a small popup confirming the item was added to the cart,frontend,ai-draft
-Write a migration that creates workflow run and node result tables,database,https://github.com/TheGoldFlash/Area/issues/8
-Refund the wallet balance when an order is cancelled,backend,ai-draft
-Verify the OTP and mark the phone number as confirmed,backend,ai-draft
-Add endpoints to search customers by organisation name or customer ID,api,https://github.com/TonyThesslund/company-brain/issues/25
-Add an address search box that shows evidence for the surrounding area,frontend,https://github.com/AlexFar10/LandCheck/issues/70
-Display the star rating and number of reviews under the product title,frontend,ai-draft
-Move ideas out of the posts table into their own table,database,https://github.com/vcuturic/Idejas/issues/3
-Add a filter for vegetarian dishes on the menu page,frontend,me
-Rename the userName field to username in all API responses,api,ai-draft
-Fix table migrations that use MySQL syntax on SQLite and PostgreSQL,database,https://github.com/quantum-php/framework/issues/754
-Add a check constraint so stock can never be negative,database,ai-draft
-Create a DELETE /cart/items/{id} endpoint to remove an item,api,ai-draft
-Add a print button to the exam admit card page,frontend,ai-draft
-Automatically create recurring expenses like rent every month,backend,https://github.com/malikdamian/zapisani/issues/13
-Send an SMS to the customer when the order is shipped,backend,ai-draft
-Only allow verified sellers to list new products,backend,ai-draft
-Remove duplicate customer records with the same phone number,database,ai-draft
-Delete abandoned carts older than 30 days from the database,database,ai-draft
 Fetch exchange rates from an external currency API,api,ai-draft
+"The payment provider should automatically notify the system about successful payments, failed payments, and refunds.",api,me
+Sync data from a Google Sheets CSV file on a schedule,backend,https://github.com/Sura3607/LexiSprint/issues/3
+Create an agents table and fill it with sample data,database,https://github.com/Abderrahim-stifa/AICompanyOS/issues/8
+Show the side menu items dynamically based on which application the user can access,frontend,https://github.com/SPOCP/spocp-port-call-api/issues/696
+Add a price range slider to the search filter panel,frontend,ai-draft
+Show a retry button on the row when reading a form fails,frontend,https://github.com/edaubert42/applai/issues/523
+Retry failed notification emails up to three times,backend,ai-draft
+Add a /health endpoint that reports the status of the server and database,api,https://github.com/Yoyott29/Area/issues/18
+The system should check upcoming appointments each night and send reminders for the next day.,backend,me
+Create an index on product name to speed up search,database,ai-draft
+"Membership plans, class schedules, and registration details may be difficult to view on a small phone.",frontend,me
+Compute each student's GPA from their course grades,backend,ai-draft
+Restore the database from last night's backup,database,ai-draft
+Let customers choose standard or express delivery at checkout,frontend,ai-draft
+"The payment provider should automatically notify the system when a membership payment is completed, declined, or refunded.",api,me
+"The system should explain when a seat is no longer available, a trip cannot be found, or passenger details are invalid.",api,me
+Store one record per workflow run with its duration and outcome,database,https://github.com/b45ti3n/Area/issues/68
+Change the price column type from float to decimal,database,ai-draft
+Create a POST /assignments endpoint that accepts file uploads,api,ai-draft
+Show product images in a swipeable gallery on the product page,frontend,ai-draft
+Create a categories table with id name description and a link to the user,database,https://github.com/artur-calderon/studyhub/issues/17
+"Patient details, appointment history, treatment records, and payment history need to be kept securely for the required retention period.",database,me
+Each physical book copy should have a unique barcode or identification number.,database,me
+Show the weekly class timetable as a colour coded grid,frontend,ai-draft
+"After booking, the patient should see the appointment date, time, doctor's name, and a clear confirmation.",frontend,me
+Automatically create recurring expenses like rent every month,backend,https://github.com/malikdamian/zapisani/issues/13
+"Only librarians should be able to add books, remove damaged copies, or approve special borrowing requests.",backend,me
+Validate that only authorized users can link course units to degree programmes,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/105
+Store each order item in its own row with quantity and price,database,ai-draft
+Add a table that stores the last seen state of each workflow trigger,database,https://github.com/b45ti3n/Area/issues/69
+Add a login route that redirects to the Keycloak sign in page,frontend,https://github.com/denisoncorbal/bisproject/issues/3
+Add a POST /api/contact endpoint that returns 400 for invalid data,api,https://github.com/Jostrod/RatNeck-Bandpage/issues/117
+Refund the wallet balance when an order is cancelled,backend,ai-draft
+"Larger text, strong colour contrast, and clear labels would help patients with poor eyesight.",frontend,me
+The system must never allow more members into a class than its available capacity.,backend,me
+Let users mark restaurants as favourites with a heart icon,frontend,ai-draft

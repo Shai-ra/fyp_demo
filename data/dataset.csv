@@ -183,3 +183,83 @@ Compare invite emails without case sensitivity during sign up,backend,https://gi
 Fix inventory permissions so users can view each other's inventories for exchanges,backend,https://github.com/csmith1188/Formbar.js/issues/1186
 Add a POST /api/v1/auth/register endpoint that returns 409 when the email is taken,api,https://github.com/StrugariuFilip/Cashflow/issues/8
 Add a POST /api/contact endpoint that returns 400 for invalid data,api,https://github.com/Jostrod/RatNeck-Bandpage/issues/117
+"The appointment options and form fields are difficult to read and use on a small phone screen.",frontend,me
+"After booking, the patient should see the appointment date, time, doctor's name, and a clear confirmation.",frontend,me
+"Available appointment times should be grouped clearly, with unavailable times shown in a muted colour.",frontend,me
+"A short message and moving progress indicator should appear while appointment details are loading.",frontend,me
+"Larger text, strong colour contrast, and clear labels would help patients with poor eyesight.",frontend,me
+"The seat layout and passenger details are cramped and difficult to use on a small phone.",frontend,me
+"After paying, the passenger should see the trip details, seat number, ticket reference, and payment confirmation.",frontend,me
+"Departure times, prices, and available seats should be separated into clear sections with consistent colours.",frontend,me
+"A loading indicator with a short message should appear while routes and available seats are being checked.",frontend,me
+"Large readable text, high contrast, and clearly marked seat choices would help passengers with poor eyesight.",frontend,me
+"The book search and borrowing options may be too crowded to use comfortably on a small phone.",frontend,me
+"After borrowing a book, the student should see its title, due date, and borrowing confirmation.",frontend,me
+"Available books, borrowed books, and overdue books should have distinct labels and easy-to-recognise colours.",frontend,me
+"A progress message should appear while the system searches the catalogue or checks a book's availability.",frontend,me
+"Adjustable text size, strong contrast, and simple icons with text labels would help users with poor eyesight.",frontend,me
+"Membership plans, class schedules, and registration details may be difficult to view on a small phone.",frontend,me
+"After joining or paying, the member should see their plan, start date, expiry date, and confirmation.",frontend,me
+"Membership options, class times, and payment information should be separated and labelled with consistent colours.",frontend,me
+"A clear progress indicator should appear while membership details or class availability are loading.",frontend,me
+"Large text, high contrast, and simple navigation with descriptive labels would help members with poor eyesight.",frontend,me
+"The system must never assign the same doctor to two patients at the same time.",backend,me
+"The system should check upcoming appointments each night and send reminders for the next day.",backend,me
+"Only authorised medical staff should be able to view or update a patient's clinical notes.",backend,me
+"The patient should receive a confirmation after booking and a reminder before the appointment.",backend,me
+"The system has to calculate consultation charges and any applicable cancellation fees.",backend,me
+"The system must never sell the same seat to two passengers for the same trip.",backend,me
+"The system should automatically update trip availability and mark past journeys as completed each night.",backend,me
+"Only authorised staff should be able to add routes, change schedules, or cancel a trip.",backend,me
+"The passenger should receive a ticket confirmation after successful payment and an alert if the trip changes.",backend,me
+"The system has to calculate ticket prices, discounts, and any cancellation or refund amount.",backend,me
+"The system must never allow a book to be borrowed by two students at the same time.",backend,me
+"The system should check due dates each night and identify books that have become overdue.",backend,me
+"Only librarians should be able to add books, remove damaged copies, or approve special borrowing requests.",backend,me
+"The student should receive a message when a book is borrowed, due soon, overdue, or ready for collection.",backend,me
+"The system has to calculate overdue fines based on the number of late days and the library's rules.",backend,me
+"The system must never allow more members into a class than its available capacity.",backend,me
+"The system should check membership expiry dates each night and flag plans that need renewal.",backend,me
+"Only gym administrators should be able to change membership prices, approve refunds, or manage staff access.",backend,me
+"The member should receive a confirmation after payment and a reminder before a membership or class booking expires.",backend,me
+"The system has to calculate membership costs, discounts, late fees, and refunds.",backend,me
+"The mobile app needs to retrieve available doctors and appointment times and send booking or cancellation details.",api,me
+"The system needs to use a payment provider for fees and a text messaging service for appointment reminders.",api,me
+"A health insurer should be able to verify a patient's appointment and submit an eligible claim with permission.",api,me
+"The system should return a clear error message when a requested appointment time is unavailable or the details are incomplete.",api,me
+"The payment provider should automatically notify the system when a payment succeeds, fails, or is refunded.",api,me
+"The mobile app needs to retrieve routes, departure times, seat availability, and ticket details and send booking information.",api,me
+"The system needs to connect with a payment provider, a map service, and a text messaging service.",api,me
+"A travel agency should be able to check available trips and book tickets for its customers with permission.",api,me
+"The system should explain when a seat is no longer available, a trip cannot be found, or passenger details are invalid.",api,me
+"The payment provider should automatically notify the system about successful payments, failed payments, and refunds.",api,me
+"The mobile app needs to retrieve book details and availability and send requests to borrow, renew, or reserve books.",api,me
+"The system needs to use an email or text messaging service to send due-date reminders and reservation alerts.",api,me
+"A college student portal should be able to check a student's borrowing status after receiving permission.",api,me
+"The system should return a clear response when a book is unavailable, a renewal is not allowed, or a request is incomplete.",api,me
+"The messaging service should automatically tell the system whether a reminder was delivered or failed.",api,me
+"The mobile app needs to retrieve membership details and class schedules and send sign-up, booking, and cancellation requests.",api,me
+"The system needs to connect with a payment provider and a messaging service for receipts and reminders.",api,me
+"A partner fitness platform should be able to check class availability and confirm eligible member bookings with permission.",api,me
+"The system should explain when a membership is inactive, a class is full, or submitted details are invalid.",api,me
+"The payment provider should automatically notify the system when a membership payment is completed, declined, or refunded.",api,me
+"Patient details, appointment history, treatment records, and payment history need to be kept securely for the required retention period.",database,me
+"One patient can have many appointments, and one doctor can see many patients at different times.",database,me
+"Each patient should have one unique patient number that is not assigned to anyone else.",database,me
+"Staff often search for patients by patient number, name, phone number, or appointment date.",database,me
+"Old appointment and treatment records should be archived securely while remaining available to authorised staff when needed.",database,me
+"Passenger details, ticket records, payment history, and completed journey information need to be retained for the required period.",database,me
+"One passenger can have many bookings, and one trip can have many passenger tickets.",database,me
+"Each ticket should have a unique reference number so it cannot be confused with another ticket.",database,me
+"Passengers and staff often search by ticket reference, passenger name, route, or travel date.",database,me
+"Old journey records should be archived but remain recoverable for refunds, complaints, and reporting.",database,me
+"Book details, borrowing history, member records, and fine payments need to be kept for future reference.",database,me
+"One student can borrow many books over time, and one book title can have many physical copies.",database,me
+"Each physical book copy should have a unique barcode or identification number.",database,me
+"Students and librarians often search by book title, author, subject, barcode, or student number.",database,me
+"Old borrowing records should be archived and recoverable when needed for disputes or academic records.",database,me
+"Member details, membership history, payment records, and attendance history need to be retained securely.",database,me
+"One member can make many class bookings, and one membership plan can be used by many members.",database,me
+"Each member should have a unique membership number that is not shared with another person.",database,me
+"Staff often search for members by membership number, name, phone number, or membership status.",database,me
+"Expired membership and old attendance records should be archived but remain available for renewals and reports.",database,me
