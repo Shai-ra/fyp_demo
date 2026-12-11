@@ -120,3 +120,66 @@ Split the full name column into first name and last name,database,ai-draft
 Write a query that counts orders per district,database,ai-draft
 Add a check constraint so stock can never be negative,database,ai-draft
 Partition the orders table by year,database,ai-draft
+Show the side menu items dynamically based on which application the user can access,frontend,https://github.com/SPOCP/spocp-port-call-api/issues/696
+Redesign the storefront and admin pages with a modern user interface,frontend,https://github.com/piyushmakhija28/mvp-amazon/issues/9
+Add authentication middleware that checks every request on the server,backend,https://github.com/Sura3607/LexiSprint/issues/6
+Create REST API handlers and connect them to the server router,api,https://github.com/Sura3607/LexiSprint/issues/6
+Update the user's learning streak when a study session ends,backend,https://github.com/Sura3607/LexiSprint/issues/5
+Generate a four round study session from the pool of saved words,backend,https://github.com/Sura3607/LexiSprint/issues/4
+Sync data from a Google Sheets CSV file on a schedule,backend,https://github.com/Sura3607/LexiSprint/issues/3
+Use database transactions so conversion records are not lost when saving,database,https://github.com/mygogocash/gogocash-monorepo/issues/8978
+Return structured error responses that say where each error came from,api,https://github.com/kiskaadee/type-hints/issues/2
+Fix orders not being saved after moving to the new Postgres database,database,https://github.com/mygogocash/gogocash-monorepo/issues/8973
+Write a seed script that fills the development database with sample users and posts,database,https://github.com/hack4impact-calpoly/slo-village/issues/22
+Create a reports schema that stores who reported which post,database,https://github.com/hack4impact-calpoly/slo-village/issues/21
+Create a categories table with id name description and a link to the user,database,https://github.com/artur-calderon/studyhub/issues/17
+Create a notes table linked to users with title content category and timestamps,database,https://github.com/artur-calderon/studyhub/issues/14
+Create a users table with a unique email and a hashed password,database,https://github.com/artur-calderon/studyhub/issues/9
+Move ideas out of the posts table into their own table,database,https://github.com/vcuturic/Idejas/issues/3
+Add a table that stores the last seen state of each workflow trigger,database,https://github.com/b45ti3n/Area/issues/69
+Store one record per workflow run with its duration and outcome,database,https://github.com/b45ti3n/Area/issues/68
+Fix table migrations that use MySQL syntax on SQLite and PostgreSQL,database,https://github.com/quantum-php/framework/issues/754
+Write a migration that creates workflow run and node result tables,database,https://github.com/TheGoldFlash/Area/issues/8
+Set up migration tooling and run migrations when the server starts,database,https://github.com/TheGoldFlash/Area/issues/7
+Create an agents table and fill it with sample data,database,https://github.com/Abderrahim-stifa/AICompanyOS/issues/8
+Add subcategories to product categories using a parent category column,database,https://github.com/ediiin/rsl-market/issues/17
+Add missing database indexes to speed up the recipe list,database,https://github.com/dominikdorawaa/Mealories/issues/241
+Add endpoints to search published guides and return guide details,api,https://github.com/TonyThesslund/company-brain/issues/28
+Add an endpoint that returns agreement details and downloads the agreement as a PDF,api,https://github.com/TonyThesslund/company-brain/issues/27
+Add endpoints to search laptops by device ID and list linked tickets,api,https://github.com/TonyThesslund/company-brain/issues/26
+Add endpoints to search customers by organisation name or customer ID,api,https://github.com/TonyThesslund/company-brain/issues/25
+Build an HTTP endpoint that receives prediction logs and checks project tokens,api,https://github.com/aither-computer/aither/issues/30
+Add an endpoint that receives OpenTelemetry traces,api,https://github.com/aither-computer/aither/issues/14
+Add a /health endpoint that reports the status of the server and database,api,https://github.com/Yoyott29/Area/issues/18
+Add liveness and readiness endpoints for monitoring,api,https://github.com/lucasmazevedo/signport/issues/20
+Add admin endpoints to list create and update products,api,https://github.com/sidnei-junior/keep-card/issues/79
+Automatically create recurring expenses like rent every month,backend,https://github.com/malikdamian/zapisani/issues/13
+Require the asset owner to approve before an asset is added to a data product,backend,https://github.com/open-metadata/OpenMetadata/issues/39712
+Record every stock change as a stock movement entry instead of editing the quantity,backend,https://github.com/ediiin/rsl-market/issues/15
+Add a finance dashboard showing revenue costs and profit,frontend,https://github.com/malikdamian/zapisani/issues/15
+Make the Add Item button open a dialog on the dashboard like the other buttons,frontend,https://github.com/Paul-Austin-Oswego-CSC480-HCI521/gift-app/issues/306
+Add an optional Until field to the add entry form,frontend,https://github.com/isaac-world/yala/issues/141
+Add a login route that redirects to the Keycloak sign in page,frontend,https://github.com/denisoncorbal/bisproject/issues/3
+Add a switch between Estonian and English for the interface,frontend,https://github.com/rakenduste-programmeerimine-2026/Excel-for-Dummies/issues/111
+Add an address search box that shows evidence for the surrounding area,frontend,https://github.com/AlexFar10/LandCheck/issues/70
+Add a Getting Help page with a link to report problems,frontend,https://github.com/chrishavlin/spectra_inspector/issues/245
+Add a remove photo button to the craft form,frontend,https://github.com/cnblkGH/SWE573Repository/issues/39
+Clean up the code of the grading page form,frontend,https://github.com/fdnd-agency/footguard/issues/500
+Create a contact page with an email and message form,frontend,https://github.com/Jostrod/RatNeck-Bandpage/issues/118
+Show a retry button on the row when reading a form fails,frontend,https://github.com/edaubert42/applai/issues/523
+Build reusable form components for buttons inputs chips and checkboxes,frontend,https://github.com/satrialeka-sate/pelita-care/issues/3
+Add a totals page and an adjustment form for staff,frontend,https://github.com/StokicMarko/seaweed-platform-clearshore/issues/246
+Create an order form and status button with input validation and screen reader announcements,frontend,https://github.com/BiscuitPapi/production-order-dashboard/issues/6
+Add a button on the admin page that deactivates all visible groups,frontend,https://github.com/Oslo-kommune-Utdanningsetaten/mestring/issues/277
+Remove the refresh button from the feed page,frontend,https://github.com/Forge-NU/software-team-1/issues/122
+Design the candidate application form with name photo and reasoning fields,frontend,https://github.com/codersforcauses/aeva-voting-system/issues/5
+Check the server connection and validate the user's permissions,backend,https://github.com/dr3as/immich-memories/issues/5
+Only let authorized users manage academic years and semesters,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/116
+Validate that only authorized users can link course units to degree programmes,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/105
+Only let authorized users create update and delete course units,backend,https://github.com/APONTAUA/FullStack-ApontaUA/issues/97
+Send an optional notification email when a contact message is received,backend,https://github.com/hamdaaden/hamda-aden-portfolio/issues/22
+Deliver emails with permission checks and automatic retries,backend,https://github.com/theharithsa/SalesDrone/issues/256
+Compare invite emails without case sensitivity during sign up,backend,https://github.com/iuliandita/ditero/issues/1293
+Fix inventory permissions so users can view each other's inventories for exchanges,backend,https://github.com/csmith1188/Formbar.js/issues/1186
+Add a POST /api/v1/auth/register endpoint that returns 409 when the email is taken,api,https://github.com/StrugariuFilip/Cashflow/issues/8
+Add a POST /api/contact endpoint that returns 400 for invalid data,api,https://github.com/Jostrod/RatNeck-Bandpage/issues/117

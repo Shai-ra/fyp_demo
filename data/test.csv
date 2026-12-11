@@ -1,20 +1,29 @@
 text,label,source
-Store marks in a results table keyed by student and course,database,ai-draft
-Store delivery addresses in a separate addresses table,database,ai-draft
-Generate a PDF admit card for each eligible student,backend,ai-draft
-Show the weekly class timetable as a colour coded grid,frontend,ai-draft
-Hide a product automatically when its stock reaches zero,backend,ai-draft
-Write a query that lists the top five sellers by revenue this month,database,ai-draft
-Show the seller name and rating near the product price,frontend,ai-draft
-Let shoppers pick a size and colour before adding a product to the cart,frontend,ai-draft
-Rename the userName field to username in all API responses,api,ai-draft
-Return image URLs instead of raw files from GET /products,api,ai-draft
 Connect to the Khalti API to verify a payment,api,ai-draft
-Recalculate the seller rating every time a review is posted,backend,ai-draft
-Store each order item in its own row with quantity and price,database,ai-draft
+Add an endpoint that returns agreement details and downloads the agreement as a PDF,api,https://github.com/TonyThesslund/company-brain/issues/27
+Use the Google Maps Distance Matrix API to estimate delivery time,api,ai-draft
+Link riders to orders with a rider_id foreign key,database,ai-draft
+Keep the Add to Cart button visible while scrolling on mobile,frontend,ai-draft
+Add a soft delete column to the products table,database,ai-draft
+Clean up the code of the grading page form,frontend,https://github.com/fdnd-agency/footguard/issues/500
+Write Swagger documentation for the order endpoints,api,ai-draft
+Fix inventory permissions so users can view each other's inventories for exchanges,backend,https://github.com/csmith1188/Formbar.js/issues/1186
+Create a POST /assignments endpoint that accepts file uploads,api,ai-draft
+Create a products table with name price stock and seller id,database,ai-draft
+Compute each student's GPA from their course grades,backend,ai-draft
+Retry failed notification emails up to three times,backend,ai-draft
+Resize uploaded restaurant photos in a background job,backend,ai-draft
+Create an order form and status button with input validation and screen reader announcements,frontend,https://github.com/BiscuitPapi/production-order-dashboard/issues/6
+Send a POST request to the courier API to book a pickup,api,ai-draft
+Show the seller name and rating near the product price,frontend,ai-draft
+Store marks in a results table keyed by student and course,database,ai-draft
+Prevent students from registering for two classes at the same time,backend,ai-draft
+Show the side menu items dynamically based on which application the user can access,frontend,https://github.com/SPOCP/spocp-port-call-api/issues/696
+Create a students table with roll number name and programme,database,ai-draft
+Grey out the buy button and show an out of stock label,frontend,ai-draft
 Show a skeleton loader while the restaurant list loads,frontend,ai-draft
-Filter offensive words out of product reviews before saving them,backend,ai-draft
-Add a status column to orders with a default of pending,database,ai-draft
-Show the live delivery rider position on a map screen,frontend,ai-draft
-Fetch exchange rates from an external currency API,api,ai-draft
 Check that the coupon has not expired before applying it,backend,ai-draft
+Add subcategories to product categories using a parent category column,database,https://github.com/ediiin/rsl-market/issues/17
+Store delivery addresses in a separate addresses table,database,ai-draft
+Lock the user account for 15 minutes after five wrong passwords,backend,ai-draft
+Add a /health endpoint that reports the status of the server and database,api,https://github.com/Yoyott29/Area/issues/18

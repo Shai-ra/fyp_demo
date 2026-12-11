@@ -1,19 +1,29 @@
 text,label,source
-Build a delivery address form with dropdowns for province and district,frontend,ai-draft
-Create a students table with roll number name and programme,database,ai-draft
-Prevent students from registering for two classes at the same time,backend,ai-draft
-Assign each new order to the nearest available rider,backend,ai-draft
-Display a countdown timer above the flash sale products,frontend,ai-draft
-Use the Google Maps Distance Matrix API to estimate delivery time,api,ai-draft
-Add an index on roll number for faster result lookups,database,ai-draft
-Log in with Google using the OAuth API,api,ai-draft
-Show an order summary box on the right side of the checkout page,frontend,ai-draft
-Translate the interface labels into Nepali when the language toggle is switched,frontend,ai-draft
+Return image URLs instead of raw files from GET /products,api,ai-draft
+Let shoppers pick a size and colour before adding a product to the cart,frontend,ai-draft
 Write a migration that renames the phone column to mobile_number,database,ai-draft
-Create a POST /assignments endpoint that accepts file uploads,api,ai-draft
-Integrate the eSewa payment API at checkout,api,ai-draft
-Retry failed notification emails up to three times,backend,ai-draft
+Deliver emails with permission checks and automatic retries,backend,https://github.com/theharithsa/SalesDrone/issues/256
+Send a one time password to the phone number during sign up,backend,ai-draft
+Display a countdown timer above the flash sale products,frontend,ai-draft
+Add a switch between Estonian and English for the interface,frontend,https://github.com/rakenduste-programmeerimine-2026/Excel-for-Dummies/issues/111
 Version the endpoints under /api/v2 without breaking v1,api,ai-draft
-Encrypt saved card details before they are stored,backend,ai-draft
-Back up the MySQL database to cloud storage every night,database,ai-draft
-Put the logout button inside the account dropdown menu,frontend,ai-draft
+Show a small popup confirming the item was added to the cart,frontend,ai-draft
+Write a migration that creates workflow run and node result tables,database,https://github.com/TheGoldFlash/Area/issues/8
+Refund the wallet balance when an order is cancelled,backend,ai-draft
+Verify the OTP and mark the phone number as confirmed,backend,ai-draft
+Add endpoints to search customers by organisation name or customer ID,api,https://github.com/TonyThesslund/company-brain/issues/25
+Add an address search box that shows evidence for the surrounding area,frontend,https://github.com/AlexFar10/LandCheck/issues/70
+Display the star rating and number of reviews under the product title,frontend,ai-draft
+Move ideas out of the posts table into their own table,database,https://github.com/vcuturic/Idejas/issues/3
+Add a filter for vegetarian dishes on the menu page,frontend,me
+Rename the userName field to username in all API responses,api,ai-draft
+Fix table migrations that use MySQL syntax on SQLite and PostgreSQL,database,https://github.com/quantum-php/framework/issues/754
+Add a check constraint so stock can never be negative,database,ai-draft
+Create a DELETE /cart/items/{id} endpoint to remove an item,api,ai-draft
+Add a print button to the exam admit card page,frontend,ai-draft
+Automatically create recurring expenses like rent every month,backend,https://github.com/malikdamian/zapisani/issues/13
+Send an SMS to the customer when the order is shipped,backend,ai-draft
+Only allow verified sellers to list new products,backend,ai-draft
+Remove duplicate customer records with the same phone number,database,ai-draft
+Delete abandoned carts older than 30 days from the database,database,ai-draft
+Fetch exchange rates from an external currency API,api,ai-draft
